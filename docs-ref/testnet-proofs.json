@@ -1,0 +1,38 @@
+[
+  {
+    "chainId": "qorechain-diana",
+    "hash": "F1E1DB2606C310401029AA8D5CA0CC40E59F252F6362B0CA0B8C063A2E93D85A",
+    "height": "11143768",
+    "memo": "cipherbrief:v1:sha256:56d2d300ceb2cd2b29367d4222fb4ef7ebdd4090a9353b29b719617b1df1c7cb",
+    "pqc_hybrid_verify": "verified",
+    "explorer": "https://explore.qore.network/tx/F1E1DB2606C310401029AA8D5CA0CC40E59F252F6362B0CA0B8C063A2E93D85A",
+    "rest": "https://api-testnet.qore.host/cosmos/tx/v1beta1/txs/F1E1DB2606C310401029AA8D5CA0CC40E59F252F6362B0CA0B8C063A2E93D85A",
+    "signer": "qor1mgnsfaqskn9dfhxg55dput4apjchp8u576ln28",
+    "signBytesVersion": "v2",
+    "localPqVerified": true,
+    "address": "qor1mgnsfaqskn9dfhxg55dput4apjchp8u576ln28",
+    "registrationTx": "402C1521CB895F46D46663648BD0823D14DDB1F7BF57EEA51D0BDB236A31835C",
+    "kemRegistrationTx": "FD76F22F45AAC1242CD411DFD8F4C730E939F1EF1888F6F5552BD7D642B7F9D9",
+    "recipients": [
+      {
+        "name": "Security Lead",
+        "address": "qor1lrcmda7plg32ryw6d5qha7l5xp7cwxum7g6d80",
+        "registrationTx": "E5A9E62D7A8E0A4D6D42E0B9D01D143AAB655EC9E80CFA75BBFB654169F0BD99",
+        "kemRegistrationTx": "9994E74B8CCE065F865958627CFBC439027DEF042A1D2FDE59CA32134024FC06"
+      },
+      {
+        "name": "General Counsel",
+        "address": "qor1054kve08pyp8zczfv6ar52n2rd08w3w0fr7l75",
+        "registrationTx": "F3344DA1151E14DFA654B1032072DCE14B6581B84B99B34CDE345B3C34180D3C",
+        "kemRegistrationTx": "356A9C325BA8AAD2B5A0D7B99B76DBB56C93FB17358044779E336658AECA6760"
+      },
+      {
+        "name": "External Auditor",
+        "address": "qor12t48edu7y3jh4y2dzf6m29y3359qcjrtkexx2z",
+        "registrationTx": "91EBF7AB410ED4CB5EF8474213D26552B9227784E278106D977EC12289D475B9",
+        "kemRegistrationTx": "E7CC31DC622895E7962F92453F5A04F2939FE7FACEA048C26E23E38AB136DE6D"
+      }
+    ],
+    "envelopeSha256": "56d2d300ceb2cd2b29367d4222fb4ef7ebdd4090a9353b29b719617b1df1c7cb"
+  }
+]

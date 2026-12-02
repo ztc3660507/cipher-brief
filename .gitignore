@@ -1,0 +1,12 @@
+.env
+.env.*
+!.env.example
+keys/
+node_modules/
+dist/
+.codex/
+coverage/
+*.log
+*.pem
+*.key
+*.tsbuildinfo

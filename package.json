@@ -1,0 +1,37 @@
+{
+  "name": "qorechain-cipher-brief",
+  "version": "1.0.0",
+  "description": "A local post-quantum diplomatic dispatch workbench for QoreChain Diana.",
+  "private": true,
+  "engines": { "node": ">=24.12" },
+  "scripts": {
+    "test": "vitest run tests",
+    "build": "tsc --noEmit && vite build web",
+    "start": "node server/index.ts",
+    "testnet:anchor": "node --env-file-if-exists=.env scripts/testnet-anchor.ts",
+    "dossier:open": "node --env-file-if-exists=.env scripts/open-dossier.ts",
+    "preview:capture": "node scripts/preview.mjs"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "Apache-2.0",
+  "type": "module",
+  "overrides": { "viem": { "ws": "8.23.1" } },
+  "dependencies": {
+    "@noble/hashes": "2.4.0",
+    "@qorechain/pqc": "0.2.3",
+    "@qorechain/qoreseal": "0.1.0",
+    "@qorechain/qoresign": "0.2.0",
+    "@qorechain/sdk": "0.14.0",
+    "@scure/bip39": "2.4.0",
+    "express": "5.3.0"
+  },
+  "devDependencies": {
+    "@types/express": "5.0.6",
+    "@types/node": "24.19.4",
+    "playwright-core": "1.65.2",
+    "typescript": "5.9.3",
+    "vite": "8.4.1",
+    "vitest": "5.1.2"
+  }
+}
